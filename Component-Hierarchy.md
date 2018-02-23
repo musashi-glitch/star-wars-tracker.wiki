@@ -29,15 +29,24 @@
       - Route: `/`
       - State: `TODO`
 
+![Home](https://s3.us-east-2.amazonaws.com/fcc-weather-app/star-wars-tracker/Capture2222.JPG)
+
 ## Results
 ###
-- Results
+- ResultsContainer
   - Routes:
     - `/people`
     - `/places`
     - `/vehicles`
   - Components
-    - `ResultsContainer` + `ResultCard` + `ResultData`      
+    - `ResultsContainer`      
       - State: `TODO`
-    - `ResultHeading` + `FavoriteIcon`      
+
+![ResultsContainer](https://s3.us-east-2.amazonaws.com/fcc-weather-app/star-wars-tracker/Capture2.JPG)
+
+- ResultsCard
+  - Components
+    - `ResultCard` + `ResultData` + `ResultHeading` + `FavoriteIcon`      
       - State: `TODO`
+
+![ResultsContainer](https://s3.us-east-2.amazonaws.com/fcc-weather-app/star-wars-tracker/helloJPG.JPG)
