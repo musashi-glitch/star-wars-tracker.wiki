@@ -23,3 +23,21 @@
 
 ## Home
 ###
+- Home
+  - Components:
+    - `OptionsContainer` + `Option`
+      - Route: `/`
+      - State: `TODO`
+
+## Results
+###
+- Results
+  - Routes:
+    - `/people`
+    - `/places`
+    - `/vehicles`
+  - Components
+    - `ResultsContainer` + `ResultCard` + `ResultData`      
+      - State: `TODO`
+    - `ResultHeading` + `FavoriteIcon`      
+      - State: `TODO`
