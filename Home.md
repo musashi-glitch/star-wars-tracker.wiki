@@ -1,12 +1,11 @@
 Welcome to the star-wars-tracker wiki!
 
-### Star Wars Tracker Design Docs
-
-***
+# **Star Wars Tracker Design Docs**
 
 Star Wars Tracker Live
 
-* MVP List
-* Component Hierarchy with Wireframes
-* Sample State
-* Routes 
+## Table of Contents 
+- [MVP List](#purpose)
+- [Component Hierarchy and Wireframes](#technologies)
+- [Sample State](#process)
+- [Routes](#process)
