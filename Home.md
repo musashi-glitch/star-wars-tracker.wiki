@@ -5,7 +5,7 @@ Welcome to the star-wars-tracker wiki!
 Star Wars Tracker Live
 
 ## Table of Contents 
-- [MVP List](#purpose)
+- [MVP List](#MVPList)
 - [Component Hierarchy and Wireframes](#technologies)
 - [Sample State](#process)
 - [Routes](#process)
