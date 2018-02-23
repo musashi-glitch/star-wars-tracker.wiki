@@ -1,9 +1,9 @@
 ## Front-End Routes
-* / - home
-* /people - show people cards
-* /planets- show planet cards
-* /vehicles - show vehicle cards
-* /favorites- show favorited cards 
+* `/` - home
+* `/people` - show people cards
+* `/planets` - show planet cards
+* `/vehicles` - show vehicle cards
+* `/favorites` - show favorited cards 
 
 ## API Endpoints
 ### `people`
