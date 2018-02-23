@@ -1,6 +1,6 @@
 Welcome to the star-wars-tracker wiki!
 
-Star Wars Tracker Design Docs
+### Star Wars Tracker Design Docs
 
 ***
 
