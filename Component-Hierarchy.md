@@ -39,9 +39,9 @@
   - Components
     - `ResultsContainer`      
       - State:
-        - People: `Name`, `Homeworld`, `Species`, `Language`, `Homeworld Population`
-        - Planets: `Name`, `Terrain`, `Population`, `Climate`, `Residents`
-        - Vehicles: `Name`, `Model`, `Class`, `Number of Passengers`
+        - People: `name`, `homeworld`, `species`, `language`, `homeworldPopulation`
+        - Planets: `name`, `terrain`, `population`, `climate`, `residents`
+        - Vehicles: `name`, `model`, `class`, `numOfPassengers`
 
 ![ResultsContainer](https://s3.us-east-2.amazonaws.com/fcc-weather-app/star-wars-tracker/Capture2.JPG)
 
